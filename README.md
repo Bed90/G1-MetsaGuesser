@@ -13,7 +13,8 @@ Final data is composed from three sources:
 - `data/lidar.csv`: stand height statistics.
 
 The raw data is processed in the following notebooks:
-
 - `get_forrestry_data.ipynb`: builds a WFS request to the Estonian Forest Register and saves the inventory data.
 - `get_sentinel_data.ipynb`: uses the Sentinel Hub Statistical API to compute band statistics server-side. This requires an account and API credentials.
 - `get_lidar_data.ipynb`: computes height and intensity statistics from the LiDAR point clouds.
+
+The final processing is done in `model.ipynb`, which contains code for training and tuning a ML model. 
